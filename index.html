@@ -3194,7 +3194,7 @@
       if (!wall) return;
       wall.innerHTML = GALLERY_PHOTOS.map(function(p) {
         var itemStyle = p.rotate ? ' style="--img-rotate:' + p.rotate + 'deg"' : '';
-        return '<div class="photo-wall-item" onclick="window.open(\'https://form.jotform.com/261029135346049\',\'_blank\')"' + itemStyle + '>' +
+        return '<div class="photo-wall-item" role="button" tabindex="0" onclick="window.open(\'https://form.jotform.com/261029135346049\',\'_blank\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();window.open(\'https://form.jotform.com/261029135346049\',\'_blank\')}"' + itemStyle + '>' +
           '<img src="images/gallery/' + p.file + '" alt="' + p.label + '" loading="lazy"' +
           ' onerror="this.closest(\'.photo-wall-item\').style.display=\'none\'">' +
           '<div class="photo-wall-label">' + p.label + '</div>' +
@@ -3320,8 +3320,8 @@
         } else if (new Date(y, m, d).getTime() === today.getTime()) {
           cls += ' today';
         }
-        var clickAttr = isDisabled ? '' : ' onclick="event.stopPropagation();dpPick(\'' + iso + '\')"';
-        html += '<div class="' + cls + '"' + clickAttr + '>' + d + '</div>';
+        var interactAttr = isDisabled ? '' : ' role="button" tabindex="0" onclick="event.stopPropagation();dpPick(\'' + iso + '\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();event.stopPropagation();dpPick(\'' + iso + '\')}"';
+        html += '<div class="' + cls + '"' + interactAttr + '>' + d + '</div>';
       }
       html += '</div>';
       html += '<div class="dp-footer">' +
@@ -3439,7 +3439,7 @@
         var t = TIERS[key];
         var isSelected = tier.name.toLowerCase() === key;
         var perkList = perks[key].join('<br>');
-        return '<div class="upgrade-plan' + (isSelected ? ' selected' : '') + '" onclick="setSimTier(\'' + key + '\')">' +
+        return '<div class="upgrade-plan' + (isSelected ? ' selected' : '') + '" role="button" tabindex="0" onclick="setSimTier(\'' + key + '\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();setSimTier(\'' + key + '\')}">' +
           '<div class="upgrade-plan-name">' + t.name + '</div>' +
           '<div class="upgrade-plan-price">' + (t.price ? '$' + t.price : 'Free') + (t.price ? '<small>/mo</small>' : '') + '</div>' +
           '<div class="upgrade-plan-perks">' + perkList + '</div>' +
