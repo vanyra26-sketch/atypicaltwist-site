@@ -2626,8 +2626,8 @@
   <div id="dp-popup" class="date-picker-popup"></div>
 
   <div class="modal-overlay" id="modal" onclick="closeModal(event)">
-    <div class="modal">
-      <button class="modal-close" onclick="document.getElementById('modal').classList.remove('open')">&times;</button>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+      <button class="modal-close" onclick="document.getElementById('modal').classList.remove('open')" aria-label="Close">&times;</button>
       <div id="modal-body"></div>
     </div>
   </div>
@@ -2905,7 +2905,7 @@
       var highlights = (cruise.highlights || []).map(function(h){ return '<li style="font-size:.85rem;color:#555;padding:.2rem 0">- ' + h + '</li>'; }).join('');
       document.getElementById('modal-body').innerHTML =
         '<p class="modal-eyebrow">' + (cruise.destination || 'Voyage') + '</p>' +
-        '<h2 class="modal-title">' + cruise.name + '</h2>' +
+        '<h2 class="modal-title" id="modal-heading">' + cruise.name + '</h2>' +
         '<div class="modal-details"><p>' + (cruise.description || '') + '</p>' +
         (highlights ? '<ul style="margin-top:.75rem;list-style:none;padding:0">' + highlights + '</ul>' : '') +
         '</div>' +
@@ -3171,7 +3171,14 @@
       document.body.style.overflow = '';
     }
     document.addEventListener('keydown', function(e) {
-      if (e.key === 'Escape') hidePrivacy();
+      if (e.key !== 'Escape') return;
+      if (document.getElementById('privacy-overlay').classList.contains('active')) { hidePrivacy(); return; }
+      if (document.getElementById('modal').classList.contains('open')) { document.getElementById('modal').classList.remove('open'); return; }
+      if (document.getElementById('alerts-modal').classList.contains('open')) { closeAlertsModal(); return; }
+      if (document.getElementById('about-overlay').classList.contains('open')) { closeAbout(); return; }
+      if (document.getElementById('contact-overlay').classList.contains('open')) { closeContactModal(); return; }
+      if (document.getElementById('inquiry-overlay').classList.contains('open')) { closeInquiryModal(); return; }
+      if (document.getElementById('lead-overlay').classList.contains('open')) { closeLeadModal(); return; }
     });
 
     // ============================================================
@@ -3455,7 +3462,7 @@
       }).join('');
       document.getElementById('modal-body').innerHTML =
         '<p class="modal-eyebrow">Account</p>' +
-        '<h2 class="modal-title">Choose Your Plan</h2>' +
+        '<h2 class="modal-title" id="modal-heading">Choose Your Plan</h2>' +
         '<p style="color:var(--mist);font-size:.85rem;margin-bottom:1.5rem">Currently on <strong style="color:var(--gold)">' + tier.name + '</strong>. ' +
         'This is a preview - payments coming soon.</p>' +
         '<div class="upgrade-plans">' + plansHtml + '</div>' +
@@ -4179,11 +4186,11 @@
 
   <!-- Alerts Modal -->
   <div class="modal-overlay" id="alerts-modal" onclick="closeAlertsModal(event)">
-    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Get Alerts" style="max-width:480px">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="alerts-modal-heading" style="max-width:480px">
       <button class="modal-close" onclick="closeAlertsModal()" aria-label="Close">&times;</button>
       <div id="alerts-modal-body">
         <p class="modal-eyebrow">STAY IN THE LOOP</p>
-        <h2 class="modal-title">Get Cruise Alerts</h2>
+        <h2 class="modal-title" id="alerts-modal-heading">Get Cruise Alerts</h2>
         <p style="color:var(--mist);font-size:.95rem;margin:.5rem 0 1.5rem">We'll notify you when new multi-segment routes, repositioning deals, and back-to-back opportunities are added.</p>
         <div class="modal-field">
           <label class="modal-label" for="alerts-name">YOUR NAME</label>
@@ -4272,10 +4279,10 @@
 
   <!-- About Modal -->
   <div class="about-overlay" id="about-overlay" onclick="if(event.target===this)closeAbout()">
-    <div class="about-modal">
-      <button class="about-modal-close" onclick="closeAbout()">&times;</button>
+    <div class="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-modal-heading">
+      <button class="about-modal-close" onclick="closeAbout()" aria-label="Close">&times;</button>
       <div class="about-eyebrow">About</div>
-      <h2 class="about-title">Atypical Twist Travel</h2>
+      <h2 class="about-title" id="about-modal-heading">Atypical Twist Travel</h2>
       <div class="about-body">
         <p>Hi, I&rsquo;m Vanessa &mdash; founder of Atypical Twist Travel and the person everyone always called to plan the trip. &#x1F604;</p>
         <p>I&rsquo;ve personally explored the Caribbean, Europe, and beyond &mdash; from the turquoise waters of Aruba and Grand Cayman to the cobblestone streets of Lisbon and the Greek Isles. My Mediterranean cruise through Greece and the Amalfi Coast is the trip that changed everything for me, and the reason I do what I do today.</p>
@@ -4288,10 +4295,10 @@
 
   <!-- Contact Modal -->
   <div class="contact-overlay" id="contact-overlay" onclick="if(event.target===this)closeContactModal()">
-    <div class="contact-modal">
-      <button class="contact-modal-close" onclick="closeContactModal()">&times;</button>
+    <div class="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-heading">
+      <button class="contact-modal-close" onclick="closeContactModal()" aria-label="Close">&times;</button>
       <div class="contact-modal-eyebrow">Get in Touch</div>
-      <h2 class="contact-modal-title">Let me help you plan your perfect getaway!</h2>
+      <h2 class="contact-modal-title" id="contact-modal-heading">Let me help you plan your perfect getaway!</h2>
       <p class="contact-modal-sub">Fill out the form below and I&rsquo;ll get back to you soon.</p>
       <div class="contact-modal-form">
         <iframe src="https://form.jotform.com/260750291218050" width="100%" height="580" scrolling="yes" allowtransparency="true" style="border:none;display:block;"></iframe>
@@ -4301,10 +4308,10 @@
 
   <!-- Inquiry Modal (EmailJS — opened from Inquire Now on cruise cards) -->
   <div class="inquiry-overlay" id="inquiry-overlay" onclick="if(event.target===this)closeInquiryModal()">
-    <div class="inquiry-modal">
-      <button class="inquiry-modal-close" onclick="closeInquiryModal()">&times;</button>
+    <div class="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby="inquiry-modal-heading">
+      <button class="inquiry-modal-close" onclick="closeInquiryModal()" aria-label="Close">&times;</button>
       <div class="inquiry-modal-eyebrow">Plan Your Voyage</div>
-      <h2 class="inquiry-modal-title">Let&rsquo;s find the perfect cruise for you!</h2>
+      <h2 class="inquiry-modal-title" id="inquiry-modal-heading">Let&rsquo;s find the perfect cruise for you!</h2>
       <p class="inquiry-modal-sub">Fill out the form below and I&rsquo;ll get back to you with options and pricing.</p>
       <div class="inq-form">
         <div class="cf-field">
@@ -4341,8 +4348,8 @@
 
   <!-- Lead Capture Modal -->
   <div class="lead-overlay" id="lead-overlay" onclick="if(event.target===this)closeLeadModal()">
-    <div class="lead-modal">
-      <button class="lead-modal-close" onclick="closeLeadModal()">&times;</button>
+    <div class="lead-modal" role="dialog" aria-modal="true" aria-labelledby="lead-modal-title">
+      <button class="lead-modal-close" onclick="closeLeadModal()" aria-label="Close">&times;</button>
       <div class="lead-modal-eyebrow">Cruise Inquiry</div>
       <h2 class="lead-modal-title" id="lead-modal-title"></h2>
       <p class="lead-modal-sub">Let me find you the best deal &mdash; leave your info and I&rsquo;ll be in touch!</p>
