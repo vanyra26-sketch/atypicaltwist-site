@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>We're Making Improvements | AtypicalTwist</title>
+  <meta name="description" content="AtypicalTwist is currently undergoing improvements. We'll be back shortly.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:   #0f0e0c;
+      --sand:  #f5f0e8;
+      --ocean: #1a3a4a;
+      --gold:  #9a7a3f;
+      --rust:  #c0553a;
+      --mist:  #8a9ea8;
+      --foam:  #c8dde8;
+    }
+
+    html, body {
+      height: 100%;
+    }
+
+    body {
+      background-color: var(--sand);
+      color: var(--ocean);
+      font-family: 'DM Sans', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 2rem 1.5rem;
+      text-align: center;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .wordmark {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.6rem, 5vw, 2.2rem);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--ocean);
+      margin-bottom: 2.5rem;
+      text-transform: uppercase;
+    }
+
+    /* Gold used only for decorative brand accent (logotype) — exempt under WCAG 1.4.3 */
+    .wordmark span {
+      color: var(--gold);
+    }
+
+    .divider {
+      width: 48px;
+      height: 2px;
+      background: var(--gold);
+      margin: 0 auto 2.5rem;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 6vw, 3rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: var(--ocean);
+      margin-bottom: 1.25rem;
+      max-width: 560px;
+    }
+
+    /* --rust on --sand at 2–3rem (32–48px / 24–36pt) = large text, needs 3:1; ratio ~3.95:1 ✓ */
+    h1 em {
+      font-style: italic;
+      color: var(--rust);
+    }
+
+    p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--ocean);
+      max-width: 440px;
+      margin-bottom: 2.5rem;
+    }
+
+    .contact-block {
+      border: 1px solid var(--foam);
+      border-radius: 4px;
+      padding: 1.25rem 2rem;
+      background: rgba(200, 221, 232, 0.18);
+      max-width: 400px;
+      width: 100%;
+    }
+
+    .contact-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ocean);
+      margin-bottom: 0.5rem;
+    }
+
+    /* --ocean on --sand: contrast ~9.5:1 ✓ AA (normal + large text) */
+    .contact-link {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--ocean);
+      text-decoration: none;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 1px;
+      word-break: break-all;
+    }
+
+    .contact-link:hover {
+      color: var(--ocean);
+      border-color: var(--ocean);
+    }
+
+    .contact-link:focus {
+      color: var(--ocean);
+      outline: none;
+    }
+
+    .contact-link:focus-visible {
+      outline: 2px solid var(--ocean);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    footer {
+      margin-top: 3.5rem;
+      font-size: 0.78rem;
+      color: var(--ocean);
+      letter-spacing: 0.03em;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .contact-link { transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <div class="wordmark">Atypical<span>Twist</span></div>
+
+    <div class="divider" role="presentation"></div>
+
+    <h1>We're making <em>improvements</em></h1>
+
+    <p>Need help, or an accessible way to book? Email us.</p>
+
+    <div class="contact-block">
+      <p class="contact-label">Get in touch</p>
+      <a class="contact-link" href="mailto:AtypicalTwistTravel@gmail.com">
+        AtypicalTwistTravel@gmail.com
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; <span id="yr"></span> AtypicalTwist &mdash; All rights reserved
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
