@@ -2409,7 +2409,7 @@
     <div id="tab-simple" class="tab-panel" style="display:none">
       <div class="filter-grid">
         <div class="filter-group">
-          <label>Destination</label>
+          <label for="filter-destination">Destination</label>
           <select id="filter-destination" onchange="applyFilters()">
             <option value="">All Destinations</option>
             <option value="Caribbean">Caribbean</option>
@@ -2420,7 +2420,7 @@
           </select>
         </div>
         <div class="filter-group">
-          <label>Duration</label>
+          <label for="filter-duration">Duration</label>
           <select id="filter-duration" onchange="applyFilters()">
             <option value="">Any Length</option>
             <option value="short">Short (1-7 nights)</option>
@@ -2429,7 +2429,7 @@
           </select>
         </div>
         <div class="filter-group">
-          <label>Departure Port</label>
+          <label for="filter-port">Departure Port</label>
           <select id="filter-port" onchange="applyFilters()">
             <option value="">Any Port</option>
             <option value="Miami">Miami</option>
@@ -2440,7 +2440,7 @@
           </select>
         </div>
         <div class="filter-group">
-          <label>Max Price (per person)</label>
+          <label for="filter-price">Max Price (per person)</label>
           <select id="filter-price" onchange="applyFilters()">
             <option value="">No Limit</option>
             <option value="500">Under $500</option>
@@ -2450,16 +2450,16 @@
           </select>
         </div>
         <div class="filter-group">
-          <label>Departure Date</label>
+          <label for="qs-date-btn">Departure Date</label>
           <button type="button" id="qs-date-btn" class="date-display placeholder"
             onclick="event.stopPropagation();dpClose();dpOpenQS(this)">Any date...</button>
         </div>
         <div class="filter-group">
-          <label>Keyword</label>
+          <label for="filter-keyword">Keyword</label>
           <input type="text" id="filter-keyword" placeholder="Ship, port, highlight...">
         </div>
         <div class="filter-group">
-          <label>Sort By</label>
+          <label for="sort-select">Sort By</label>
           <select id="sort-select" onchange="applyFilters()">
             <option value="featured">Featured First</option>
             <option value="price-asc">Price: Low to High</option>
@@ -3911,19 +3911,19 @@
         '<h2 class="modal-title" style="margin-bottom:1rem">' + title + '</h2>' +
         detailsHtml +
         '<div style="margin-top:1.25rem">' +
-          '<label style="' + labelStyle + '">Full Name</label>' +
+          '<label for="inq-name" style="' + labelStyle + '">Full Name</label>' +
           '<input id="inq-name" type="text" placeholder="Jane Smith" style="' + inputStyle + '">' +
         '</div>' +
         '<div style="margin-top:1rem">' +
-          '<label style="' + labelStyle + '">Email Address</label>' +
+          '<label for="inq-email" style="' + labelStyle + '">Email Address</label>' +
           '<input id="inq-email" type="email" placeholder="jane@email.com" style="' + inputStyle + '">' +
         '</div>' +
         '<div style="margin-top:1rem">' +
-          '<label style="' + labelStyle + '">Phone Number <span style="font-weight:400;opacity:.6">(optional)</span></label>' +
+          '<label for="inq-phone" style="' + labelStyle + '">Phone Number <span style="font-weight:400;opacity:.6">(optional)</span></label>' +
           '<input id="inq-phone" type="tel" placeholder="+1 954.546.1546 / 772.475.5155" style="' + inputStyle + '">' +
         '</div>' +
         '<div style="margin-top:1rem">' +
-          '<label style="' + labelStyle + '">Cabin Type</label>' +
+          '<label for="inq-cabin" style="' + labelStyle + '">Cabin Type</label>' +
           '<select id="inq-cabin" style="' + inputStyle + '">' +
             '<option value="">Select cabin type...</option>' +
             '<option value="Inside">Inside</option>' +
@@ -3935,20 +3935,20 @@
         '</div>' +
         '<div style="margin-top:1rem;display:flex;gap:.75rem;flex-wrap:wrap">' +
           '<div style="flex:1;min-width:140px">' +
-            '<label style="' + labelStyle + '">Travel Dates From</label>' +
+            '<label for="inq-travel-from" style="' + labelStyle + '">Travel Dates From</label>' +
             '<input id="inq-travel-from" type="date" style="' + inputStyle + '">' +
           '</div>' +
           '<div style="flex:1;min-width:140px">' +
-            '<label style="' + labelStyle + '">Travel Dates To</label>' +
+            '<label for="inq-travel-to" style="' + labelStyle + '">Travel Dates To</label>' +
             '<input id="inq-travel-to" type="date" style="' + inputStyle + '">' +
           '</div>' +
         '</div>' +
         '<div style="margin-top:1rem">' +
-          '<label style="' + labelStyle + '">Budget Per Person</label>' +
+          '<label for="inq-budget" style="' + labelStyle + '">Budget Per Person</label>' +
           '<input id="inq-budget" type="text" placeholder="e.g. $500–1,500 per person" style="' + inputStyle + '">' +
         '</div>' +
         '<div style="margin-top:1rem">' +
-          '<label style="' + labelStyle + '">Flexibility</label>' +
+          '<label for="inq-flexibility" style="' + labelStyle + '">Flexibility</label>' +
           '<select id="inq-flexibility" style="' + inputStyle + '">' +
             '<option value="">Select flexibility...</option>' +
             '<option value="Exact dates only">Exact dates only</option>' +
@@ -3957,7 +3957,7 @@
           '</select>' +
         '</div>' +
         '<div style="margin-top:1rem">' +
-          '<label style="' + labelStyle + '">Additional Notes <span style="font-weight:400;opacity:.6">(optional)</span></label>' +
+          '<label for="inq-notes" style="' + labelStyle + '">Additional Notes <span style="font-weight:400;opacity:.6">(optional)</span></label>' +
           '<textarea id="inq-notes" rows="3" placeholder="Anything else we should know..." style="' + inputStyle + 'resize:vertical;line-height:1.5"></textarea>' +
         '</div>' +
         '<div id="inq-error" style="display:none;color:var(--rust);font-size:.9rem;font-weight:600;margin-top:.6rem;padding:.5rem .75rem;background:rgba(192,85,58,0.08);border-radius:4px;"></div>' +
