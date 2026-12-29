@@ -279,6 +279,8 @@
     }
     .filter-group select:focus,
     .filter-group input:focus { border-color: var(--gold); }
+    .filter-group select:focus-visible,
+    .filter-group input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
     .filter-group select option { background: var(--ocean); color: var(--foam); }
 
     .search-actions {
@@ -357,6 +359,7 @@
       outline: none;
       cursor: pointer;
     }
+    .sort-label select:focus-visible { outline: 2px solid var(--ocean); outline-offset: 2px; }
 
     .cruise-grid {
       display: grid;
@@ -644,6 +647,7 @@
       transition: border-color 0.2s;
     }
     .email-form input:focus { border-color: var(--gold); }
+    .email-form input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
     .email-form input::placeholder { color: var(--mist); }
 
     .email-form button {
@@ -1029,6 +1033,7 @@
       transition: border-color 0.2s;
     }
     .segment-field input:focus { border-color: var(--gold); }
+    .segment-field input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
     .segment-field input::placeholder { color: rgba(200,221,232,0.35); }
     .segment-remove {
       background: none;
@@ -1089,6 +1094,7 @@
       text-overflow: ellipsis;
     }
     .date-display:hover, .date-display:focus { border-color: var(--gold); }
+    .date-display:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
     .date-display.placeholder { color: rgba(200,221,232,0.55); }
     .date-picker-popup {
       display: none;
@@ -1757,6 +1763,8 @@
     }
     .inq-form input:focus,
     .inq-form textarea:focus { border-color: var(--gold); }
+    .inq-form input:focus-visible,
+    .inq-form textarea:focus-visible { outline: 2px solid var(--ocean); outline-offset: 2px; }
     .inq-form input::placeholder,
     .inq-form textarea::placeholder { color: var(--mist); }
     .inq-form textarea { resize: vertical; line-height: 1.6; min-height: 100px; }
