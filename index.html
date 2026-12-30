@@ -107,7 +107,7 @@
       font-weight: 400;
       font-style: italic;
       letter-spacing: 0.04em;
-      color: var(--gold);
+      color: #7a5c14;
       line-height: 1.05;
     }
 
@@ -170,7 +170,7 @@
       opacity: 0;
       animation: fadeUp 1s 0.4s forwards;
     }
-    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero h1 em { font-style: italic; color: #7a5c14; }
 
     .hero-sub {
       margin-top: 1.5rem;
@@ -239,10 +239,10 @@
       color: var(--foam);
       margin-bottom: 0.5rem;
     }
-    .search-title em { color: var(--gold); font-style: italic; }
+    .search-title em { color: #c4a052; font-style: italic; }
 
     .search-sub {
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       font-size: 0.88rem;
       margin-bottom: 2.5rem;
       letter-spacing: 0.04em;
@@ -260,7 +260,7 @@
       font-size: 0.68rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       margin-bottom: 0.5rem;
     }
 
@@ -307,7 +307,7 @@
     .btn-reset {
       background: transparent;
       border: 1px solid rgba(200,221,232,0.3);
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       padding: 0.85rem 1.5rem;
       font-family: var(--ff-body);
       font-size: 0.78rem;
@@ -339,7 +339,7 @@
       font-weight: 300;
       color: var(--ocean);
     }
-    .results-count span { color: var(--gold); font-style: italic; }
+    .results-count span { color: #7a5c14; font-style: italic; }
 
     .sort-label {
       font-size: 0.75rem;
@@ -607,7 +607,7 @@
       font-size: 0.7rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #7a5c14;
       margin-bottom: 1rem;
     }
 
@@ -619,7 +619,7 @@
       margin-bottom: 0.75rem;
       line-height: 1.1;
     }
-    .email-title em { font-style: italic; color: var(--gold); }
+    .email-title em { font-style: italic; color: #7a5c14; }
 
     .email-sub {
       color: #666;
@@ -648,7 +648,7 @@
     }
     .email-form input:focus { border-color: var(--gold); }
     .email-form input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-    .email-form input::placeholder { color: var(--mist); }
+    .email-form input::placeholder { color: var(--mist-aa); }
 
     .email-form button {
       padding: 1rem 1.75rem;
@@ -676,7 +676,7 @@
 
     footer {
       background: var(--ocean);
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       padding: 3rem;
       display: flex;
       justify-content: space-between;
@@ -709,12 +709,12 @@
       font-size: 1.1rem;
       font-weight: 400;
       font-style: italic;
-      color: var(--gold);
+      color: #c4a052;
       line-height: 1;
     }
 
     .footer-links a {
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       text-decoration: none;
       font-size: 0.78rem;
       letter-spacing: 0.1em;
@@ -723,7 +723,7 @@
     }
     .footer-links a:hover { color: var(--foam); }
 
-    .footer-copy { font-size: 0.72rem; color: var(--mist); margin-top: 0.25rem; }
+    .footer-copy { font-size: 0.72rem; color: rgba(200,221,232,0.85); margin-top: 0.25rem; }
     .footer-left { display: flex; flex-direction: row; align-items: center; gap: 1.5rem; }
 
     .footer-cornerstone {
@@ -742,7 +742,7 @@
     .footer-sot {
       font-size: 0.65rem;
       letter-spacing: 0.08em;
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       text-align: center;
       line-height: 1.6;
     }
@@ -770,6 +770,13 @@
       overflow-y: auto;
     }
 
+    .modal-box {
+      background: var(--sand);
+      position: relative;
+      animation: fadeUp 0.3s ease;
+      width: 90%;
+    }
+
     .modal-close {
       position: absolute;
       top: 1.25rem; right: 1.25rem;
@@ -787,7 +794,7 @@
       font-size: 0.68rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #7a5c14;
       margin-bottom: 0.75rem;
     }
 
@@ -950,7 +957,7 @@
     .search-tab {
       background: none;
       border: none;
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       font-family: var(--ff-body);
       font-size: 0.82rem;
       letter-spacing: 0.12em;
@@ -962,8 +969,8 @@
       transition: color 0.2s, border-color 0.2s;
     }
     .search-tab.active {
-      color: var(--gold);
-      border-bottom-color: var(--gold);
+      color: #c4a052;
+      border-bottom-color: #c4a052;
     }
     .search-tab:hover { color: var(--foam); }
 
@@ -972,7 +979,7 @@
 
     /* Segment builder */
     .segment-intro p {
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       font-size: 0.88rem;
       margin-bottom: 1.5rem;
     }
@@ -1016,7 +1023,7 @@
       font-size: 0.65rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       margin-bottom: 0.4rem;
     }
     .segment-field input {
@@ -1038,7 +1045,7 @@
     .segment-remove {
       background: none;
       border: 1px solid rgba(200,221,232,0.2);
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       border-radius: 6px;
       padding: 0.65rem 0.8rem;
       cursor: pointer;
@@ -1057,7 +1064,7 @@
     .segment-swap-btn {
       background: none;
       border: 1px solid rgba(200,221,232,0.15);
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       border-radius: 4px;
       width: 26px;
       height: 26px;
@@ -1095,7 +1102,7 @@
     }
     .date-display:hover, .date-display:focus { border-color: var(--gold); }
     .date-display:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-    .date-display.placeholder { color: rgba(200,221,232,0.55); }
+    .date-display.placeholder { color: rgba(200,221,232,0.85); }
     .date-picker-popup {
       display: none;
       position: fixed;
@@ -1187,7 +1194,7 @@
     .btn-add-segment {
       background: none;
       border: 1px dashed rgba(200,221,232,0.3);
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       padding: 0.75rem 1.5rem;
       border-radius: 8px;
       font-family: var(--ff-body);
@@ -1211,7 +1218,7 @@
       font-size: 0.7rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #c4a052;
       margin-bottom: 0.6rem;
     }
     .segment-chain {
@@ -1229,7 +1236,7 @@
       font-weight: 500;
     }
     .segment-chain-arrow { color: var(--gold); font-size: 0.75rem; }
-    .segment-chain-dates { color: var(--mist); font-size: 0.78rem; }
+    .segment-chain-dates { color: rgba(200,221,232,0.85); font-size: 0.78rem; }
 
     /* Segment results */
     #segment-results { margin-top: 2rem; }
@@ -1253,9 +1260,9 @@
       font-size: 0.7rem; font-weight: 700; flex-shrink: 0;
     }
     .segment-result-label { color: var(--foam); font-size: 0.88rem; }
-    .segment-result-label span { color: var(--mist); font-size: 0.78rem; margin-left: 0.5rem; }
+    .segment-result-label span { color: rgba(200,221,232,0.85); font-size: 0.78rem; margin-left: 0.5rem; }
     .no-results-msg {
-      color: var(--mist);
+      color: rgba(200,221,232,0.85);
       font-size: 0.85rem;
       padding: 0.75rem 1rem;
       background: rgba(200,221,232,0.04);
@@ -1274,9 +1281,9 @@
       flex-wrap: wrap;
       gap: 0.5rem;
     }
-    .segment-total-label { color: var(--mist); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; }
-    .segment-total-price { color: var(--gold); font-size: 1.4rem; font-family: var(--ff-display); }
-    .segment-total-nights { color: var(--foam); font-size: 0.88rem; }
+    .segment-total-label { color: var(--mist-aa); font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    .segment-total-price { color: #7a5c14; font-size: 1.4rem; font-family: var(--ff-display); }
+    .segment-total-nights { color: var(--mist-aa); font-size: 0.88rem; }
 
     
     /* ── Tier / upgrade UI ─────────────────────────────────── */
@@ -1312,7 +1319,7 @@
       margin-bottom: 0.4rem;
     }
     .upgrade-gate-sub {
-      color: var(--mist);
+      color: var(--mist-aa);
       font-size: 0.82rem;
       margin-bottom: 1.25rem;
       line-height: 1.6;
@@ -1342,7 +1349,7 @@
       font-size: 0.7rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #7a5c14;
       margin-bottom: 0.3rem;
     }
     .upgrade-plan-price {
@@ -1351,10 +1358,10 @@
       color: var(--foam);
       margin-bottom: 0.2rem;
     }
-    .upgrade-plan-price small { font-size: 0.7rem; color: var(--mist); font-family: var(--ff-body); }
+    .upgrade-plan-price small { font-size: 0.7rem; color: var(--mist-aa); font-family: var(--ff-body); }
     .upgrade-plan-perks {
       font-size: 0.75rem;
-      color: var(--mist);
+      color: var(--mist-aa);
       line-height: 1.5;
     }
     .upgrade-plan-perks span { color: var(--foam); }
@@ -1375,7 +1382,7 @@
     .btn-upgrade:hover { opacity: 0.85; }
     .tier-limit-note {
       font-size: 0.72rem;
-      color: var(--mist);
+      color: var(--mist-aa);
       margin-top: 0.6rem;
     }
     .segment-locked {
@@ -1394,7 +1401,7 @@
       font-size: 0.6rem;
       letter-spacing: 0.15em;
       text-transform: uppercase;
-      color: var(--mist);
+      color: var(--mist-aa);
       margin-bottom: 0.5rem;
     }
     .card-search-btns {
@@ -1409,7 +1416,7 @@
       border-radius: 4px;
       border: 1px solid rgba(200,221,232,0.2);
       background: rgba(200,221,232,0.06);
-      color: var(--mist);
+      color: var(--mist-aa);
       cursor: pointer;
       text-decoration: none;
       transition: all 0.15s;
@@ -1508,7 +1515,7 @@
       border: none;
       font-size: 1.6rem;
       cursor: pointer;
-      color: var(--mist);
+      color: var(--mist-aa);
       line-height: 1;
     }
     .privacy-close:hover { color: var(--deep); }
@@ -1521,7 +1528,7 @@
     }
     .privacy-modal .privacy-date {
       font-size: 0.75rem;
-      color: var(--mist);
+      color: var(--mist-aa);
       letter-spacing: 0.1em;
       text-transform: uppercase;
       margin-bottom: 2rem;
@@ -1573,7 +1580,7 @@
       font-size: 0.62rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #7a5c14;
       margin-bottom: 0.6rem;
     }
     .lead-modal-title {
@@ -1586,7 +1593,7 @@
     }
     .lead-modal-sub {
       font-size: 0.82rem;
-      color: var(--mist);
+      color: var(--mist-aa);
       margin-bottom: 1.5rem;
       line-height: 1.6;
     }
@@ -1595,7 +1602,7 @@
       top: 1rem; right: 1.25rem;
       background: none; border: none;
       font-size: 1.5rem; cursor: pointer;
-      color: var(--mist); line-height: 1;
+      color: var(--mist-aa); line-height: 1;
       transition: color 0.2s;
     }
     .lead-modal-close:hover { color: var(--ink); }
@@ -1618,7 +1625,7 @@
       padding-top: 1.1rem;
       border-top: 1px solid rgba(26,58,74,0.12);
       font-size: 0.78rem;
-      color: var(--mist);
+      color: var(--mist-aa);
     }
     .lead-modal-direct a {
       color: var(--ocean);
@@ -1656,7 +1663,7 @@
       font-size: 0.62rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #7a5c14;
       margin-bottom: 0.6rem;
     }
     .contact-modal-title {
@@ -1669,7 +1676,7 @@
     }
     .contact-modal-sub {
       font-size: 0.82rem;
-      color: var(--mist);
+      color: var(--mist-aa);
       margin-bottom: 1.5rem;
       line-height: 1.6;
     }
@@ -1678,7 +1685,7 @@
       top: 1rem; right: 1.25rem;
       background: none; border: none;
       font-size: 1.5rem; cursor: pointer;
-      color: var(--mist); line-height: 1;
+      color: var(--mist-aa); line-height: 1;
       transition: color 0.2s;
     }
     .contact-modal-close:hover { color: var(--ink); }
@@ -1710,7 +1717,7 @@
       top: 1rem; right: 1.25rem;
       background: none; border: none;
       font-size: 1.5rem; cursor: pointer;
-      color: var(--mist); line-height: 1;
+      color: var(--mist-aa); line-height: 1;
       transition: color 0.2s;
     }
     .inquiry-modal-close:hover { color: var(--ink); }
@@ -1718,7 +1725,7 @@
       font-size: 0.62rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #7a5c14;
       margin-bottom: 0.6rem;
     }
     .inquiry-modal-title {
@@ -1731,7 +1738,7 @@
     }
     .inquiry-modal-sub {
       font-size: 0.82rem;
-      color: var(--mist);
+      color: var(--mist-aa);
       margin-bottom: 1.5rem;
       line-height: 1.6;
     }
@@ -1746,7 +1753,7 @@
       font-size: 0.68rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--mist);
+      color: var(--mist-aa);
     }
     .inq-form input,
     .inq-form textarea {
@@ -1766,7 +1773,7 @@
     .inq-form input:focus-visible,
     .inq-form textarea:focus-visible { outline: 2px solid var(--ocean); outline-offset: 2px; }
     .inq-form input::placeholder,
-    .inq-form textarea::placeholder { color: var(--mist); }
+    .inq-form textarea::placeholder { color: var(--mist-aa); }
     .inq-form textarea { resize: vertical; line-height: 1.6; min-height: 100px; }
     .cf-date-row {
       display: grid;
@@ -1775,7 +1782,7 @@
       margin-bottom: 1rem;
     }
     .cf-date-row .cf-field { margin-bottom: 0; }
-    .cf-optional { font-weight: 400; opacity: 0.6; text-transform: none; letter-spacing: 0; font-size: 0.65rem; }
+    .cf-optional { font-weight: 400; color: var(--mist-aa); text-transform: none; letter-spacing: 0; font-size: 0.65rem; }
     .cf-submit-btn {
       width: 100%;
       padding: 0.85rem 1.5rem;
@@ -1872,10 +1879,10 @@
     }
     .partner-btn--tp {
       border-color: rgba(255,107,0,0.25);
-      color: rgba(255,107,0,0.8);
+      color: rgba(255,107,0,0.9);
       background: rgba(255,107,0,0.05);
     }
-    .partner-btn--tp .partner-name { color: rgba(255,107,0,0.4); }
+    .partner-btn--tp .partner-name { color: rgba(255,107,0,0.9); }
     .partner-btn--tp:hover {
       border-color: rgba(255,107,0,0.65);
       color: rgb(255,107,0);
@@ -1884,10 +1891,10 @@
     .partner-btn--tp:hover .partner-name { color: rgba(255,107,0,0.65); }
     .partner-btn--viator {
       border-color: rgba(0,163,100,0.25);
-      color: rgba(0,163,100,0.8);
+      color: rgba(0,163,100,0.9);
       background: rgba(0,163,100,0.05);
     }
-    .partner-btn--viator .partner-name { color: rgba(0,163,100,0.4); }
+    .partner-btn--viator .partner-name { color: rgba(0,163,100,0.9); }
     .partner-btn--viator:hover {
       border-color: rgba(0,163,100,0.65);
       color: rgb(0,163,100);
@@ -1921,7 +1928,7 @@
       top: 1rem; right: 1.25rem;
       background: none; border: none;
       font-size: 1.5rem; cursor: pointer;
-      color: var(--mist); line-height: 1;
+      color: var(--mist-aa); line-height: 1;
       transition: color 0.2s;
     }
     .about-modal-close:hover { color: var(--ink); }
@@ -1929,7 +1936,7 @@
       font-size: 0.62rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #7a5c14;
       margin-bottom: 0.6rem;
     }
     .about-title {
@@ -2033,7 +2040,7 @@
       content: '→';
       position: absolute;
       left: 0;
-      color: var(--gold);
+      color: #7a5c14;
     }
 
     /* ── WHY WORK WITH ME ───────────────────────────── */
@@ -2072,7 +2079,7 @@
       content: '→';
       position: absolute;
       left: 0;
-      color: var(--gold);
+      color: #c4a052;
     }
     #why-work-with-me .why-closing {
       font-size: 1rem;
@@ -2205,13 +2212,13 @@
     #search .btn-primary,
     #final-cta .btn-primary {
       background: var(--gold) !important;
-      color: var(--sand) !important;
+      color: var(--ink) !important;
     }
     #why-work-with-me .btn-primary:hover,
     #search .btn-primary:hover,
     #final-cta .btn-primary:hover {
       background: #b8934e !important;
-      color: var(--sand) !important;
+      color: var(--ink) !important;
     }
 
     /* Hero outline button: visible on dark video */
@@ -2500,7 +2507,7 @@
         <button class="btn-reset" onclick="resetSegments()" style="color:var(--sand);border:1px solid var(--sand);background:transparent;">Clear All</button>
       </div>
       <div id="book-run-cta" style="display:none;margin-top:1.5rem;padding:1.5rem;background:rgba(154,122,63,0.08);border:1px solid rgba(154,122,63,0.3);border-radius:12px;text-align:center;">
-        <p style="color:var(--mist);font-size:.85rem;margin-bottom:.5rem;letter-spacing:.06em;text-transform:uppercase;">Ready to book this run?</p>
+        <p style="color:rgba(200,221,232,0.85);font-size:.85rem;margin-bottom:.5rem;letter-spacing:.06em;text-transform:uppercase;">Ready to book this run?</p>
         <h3 style="color:var(--ocean);font-family:var(--ff-display);font-size:1.35rem;margin-bottom:.5rem;">Inquire About Your Multi-Segment Voyage</h3>
         <p style="color:var(--ink);font-size:.9rem;margin-bottom:1.25rem;opacity:.7">Send us your route and we'll help you piece it together with real availability.</p>
         <button class="btn-primary" onclick="openInquiryFromSegments()">Inquire About This Run</button>
@@ -2567,7 +2574,7 @@
     <h2 class="partners-title">Everything You Need for Your Voyage</h2>
     <p class="partners-sub">Handpicked tools and services to make every part of your trip seamless &mdash; from eSIMs to excursions.</p>
     <div style="text-align:center;margin:1.5rem 0;">
-      <a href="https://amzn.to/4n4AuIU" target="_blank" rel="noopener" style="display:inline-block;padding:0.85rem 2rem;background:transparent;color:var(--rust);font-family:var(--ff-body);font-size:0.8rem;letter-spacing:0.12em;text-transform:uppercase;border:1px solid var(--rust);text-decoration:none;border-radius:4px;transition:all 0.25s;" onmouseover="this.style.background='var(--rust)';this.style.color='var(--sand)'" onmouseout="this.style.background='transparent';this.style.color='var(--rust)'">Shop Cruise Essentials on Amazon 🛒</a>
+      <a href="https://amzn.to/4n4AuIU" target="_blank" rel="noopener" style="display:inline-block;padding:0.85rem 2rem;background:transparent;color:#cc6040;font-family:var(--ff-body);font-size:0.8rem;letter-spacing:0.12em;text-transform:uppercase;border:1px solid #cc6040;text-decoration:none;border-radius:4px;transition:all 0.25s;" onmouseover="this.style.background='#cc6040';this.style.color='var(--sand)'" onmouseout="this.style.background='transparent';this.style.color='#cc6040'">Shop Cruise Essentials on Amazon 🛒</a>
     </div>
     <div class="partners-grid">
 
@@ -2903,6 +2910,19 @@
       });
     });
 
+    // ── Modal aria-hidden helpers ──────────────────────────────────────
+    var _MODAL_IDS = ['modal','alerts-modal','privacy-overlay','about-overlay','contact-overlay','inquiry-overlay','lead-overlay'];
+    function _hideBg(activeId) {
+      document.querySelectorAll('header, main').forEach(function(el) { el.setAttribute('aria-hidden','true'); });
+      _MODAL_IDS.forEach(function(id) {
+        if (id !== activeId) { var el = document.getElementById(id); if (el) el.setAttribute('aria-hidden','true'); }
+      });
+    }
+    function _showBg() {
+      document.querySelectorAll('header, main').forEach(function(el) { el.removeAttribute('aria-hidden'); });
+      _MODAL_IDS.forEach(function(id) { var el = document.getElementById(id); if (el) el.removeAttribute('aria-hidden'); });
+    }
+
     function openModal(id) {
       var cruise = allCruises.find(function(c){ return c.id === id; });
       if (!cruise) return;
@@ -2924,11 +2944,13 @@
           '<button class="btn-primary" onclick="document.getElementById(\'modal\').classList.remove(\'open\');window.open(\'https://form.jotform.com/261029135346049\',\'_blank\')">Inquire Now</button>' +
         '</div>';
       document.getElementById('modal').classList.add('open');
+      _hideBg('modal');
     }
 
     function closeModal(e) {
       if (e.target === document.getElementById('modal')) {
         document.getElementById('modal').classList.remove('open');
+        _showBg();
       }
     }
 
@@ -3063,11 +3085,13 @@
     function showAbout() {
       document.getElementById('about-overlay').classList.add('open');
       document.body.style.overflow = 'hidden';
+      _hideBg('about-overlay');
     }
 
     function closeAbout() {
       document.getElementById('about-overlay').classList.remove('open');
       document.body.style.overflow = '';
+      _showBg();
     }
 
     // -- Contact Modal --------------------------------
@@ -3103,17 +3127,20 @@
     function openContactModal() {
       document.getElementById('contact-overlay').classList.add('open');
       document.body.style.overflow = 'hidden';
+      _hideBg('contact-overlay');
     }
 
     function closeContactModal() {
       document.getElementById('contact-overlay').classList.remove('open');
       document.body.style.overflow = '';
+      _showBg();
     }
 
     function openInquiryModal() {
       var overlay = document.getElementById('inquiry-overlay');
       overlay.classList.add('open');
       document.body.style.overflow = 'hidden';
+      _hideBg('inquiry-overlay');
       // Set Travel From minimum to today
       var today = new Date();
       var yyyy = today.getFullYear();
@@ -3126,6 +3153,7 @@
     function closeInquiryModal() {
       document.getElementById('inquiry-overlay').classList.remove('open');
       document.body.style.overflow = '';
+      _showBg();
     }
 
     // -- Lead Capture Modal --------------------------------
@@ -3154,6 +3182,7 @@
 
       document.getElementById('lead-overlay').classList.add('open');
       document.body.style.overflow = 'hidden';
+      _hideBg('lead-overlay');
     }
 
     function closeLeadModal() {
@@ -3162,17 +3191,20 @@
       document.body.style.overflow = '';
       // Clear iframe so JotForm stops running
       document.getElementById('lead-modal-form').innerHTML = '';
+      _showBg();
     }
 
     // -- Privacy Modal -----------------------------
     function showPrivacy() {
       document.getElementById('privacy-overlay').classList.add('active');
       document.body.style.overflow = 'hidden';
+      _hideBg('privacy-overlay');
     }
     function hidePrivacy(e) {
       if (e && e.target !== document.getElementById('privacy-overlay')) return;
       document.getElementById('privacy-overlay').classList.remove('active');
       document.body.style.overflow = '';
+      _showBg();
     }
     document.addEventListener('keydown', function(e) {
       if (e.key !== 'Escape') return;
@@ -3467,10 +3499,10 @@
       document.getElementById('modal-body').innerHTML =
         '<p class="modal-eyebrow">Account</p>' +
         '<h2 class="modal-title" id="modal-heading">Choose Your Plan</h2>' +
-        '<p style="color:var(--mist);font-size:.85rem;margin-bottom:1.5rem">Currently on <strong style="color:var(--gold)">' + tier.name + '</strong>. ' +
+        '<p style="color:var(--mist-aa);font-size:.85rem;margin-bottom:1.5rem">Currently on <strong style="color:#7a5c14">' + tier.name + '</strong>. ' +
         'This is a preview - payments coming soon.</p>' +
         '<div class="upgrade-plans">' + plansHtml + '</div>' +
-        '<p style="color:var(--mist);font-size:.75rem;text-align:center">Tap a plan to simulate - no charge, dev mode only</p>';
+        '<p style="color:var(--mist-aa);font-size:.75rem;text-align:center">Tap a plan to simulate - no charge, dev mode only</p>';
       document.getElementById('modal').classList.add('open');
     }
 
@@ -3762,7 +3794,7 @@
       }
       // Show CTA immediately - will hide below if matching cards are found
       if (cta) cta.style.display = 'block';
-      resultsEl.innerHTML = '<p style="color:var(--mist);font-size:.85rem;padding:1rem 0">Searching available sailings...</p>';
+      resultsEl.innerHTML = '<p style="color:var(--mist-aa);font-size:.85rem;padding:1rem 0">Searching available sailings...</p>';
       setTimeout(function() {
         var html = '';
         var totalMinPrice = 0;
@@ -3814,7 +3846,7 @@
           html += '<div class="segment-total-bar">' +
             '<div><div class="segment-total-label">Estimated Total Run</div>' +
             '<div class="segment-total-nights">' + totalNights + '+ nights at sea</div></div>' +
-            '<div class="segment-total-price">from $' + totalMinPrice.toLocaleString() + '<small style="font-size:.7rem;color:var(--mist);margin-left:.4rem">per person</small></div>' +
+            '<div class="segment-total-price">from $' + totalMinPrice.toLocaleString() + '<small style="font-size:.7rem;color:var(--mist-aa);margin-left:.4rem">per person</small></div>' +
           '</div>';
         }
         resultsEl.innerHTML = html;
@@ -4127,7 +4159,7 @@
 
     function showInquirySuccess(email) {
       document.getElementById('modal-body').innerHTML =
-        '<p class="modal-eyebrow" style="color:var(--gold)">Inquiry Sent</p>' +
+        '<p class="modal-eyebrow" style="color:#7a5c14">Inquiry Sent</p>' +
         '<h2 class="modal-title">You\'re all set!</h2>' +
         '<p style="color:var(--ocean);font-size:1rem;margin-top:.75rem">We\'ve received your message and will be in touch at <strong>' + email + '</strong> shortly.</p>' +
         '<button class="btn-primary" style="margin-top:1.75rem;font-size:1rem;padding:.8rem 2rem" ' +
@@ -4139,11 +4171,13 @@
     // ============================================================
     function openAlertsModal() {
       document.getElementById('alerts-modal').classList.add('open');
+      _hideBg('alerts-modal');
       setTimeout(function(){ var el = document.getElementById('alerts-name'); if(el) el.focus(); }, 100);
     }
     function closeAlertsModal(e) {
       if (e && e.target !== document.getElementById('alerts-modal')) return;
       document.getElementById('alerts-modal').classList.remove('open');
+      _showBg();
     }
     function submitAlerts() {
       var name  = (document.getElementById('alerts-name')  || {}).value || '';
@@ -4166,7 +4200,7 @@
       var a = document.createElement('a'); a.href = href; a.style.display = 'none';
       document.body.appendChild(a); a.click(); document.body.removeChild(a);
       document.getElementById('alerts-modal-body').innerHTML =
-        '<p class="modal-eyebrow" style="color:var(--gold)">YOU\'RE ON THE LIST</p>' +
+        '<p class="modal-eyebrow" style="color:#7a5c14">YOU\'RE ON THE LIST</p>' +
         '<h2 class="modal-title">Thanks, ' + name + '!</h2>' +
         '<p style="color:var(--ocean);font-size:1rem;margin-top:.75rem">We\'ll be in touch at <strong>' + email + '</strong> with cruise alerts.</p>' +
         '<button class="btn-primary" style="margin-top:1.75rem;font-size:1rem;padding:.8rem 2rem" onclick="document.getElementById(\'alerts-modal\').classList.remove(\'open\')">Close</button>';
@@ -4195,7 +4229,7 @@
       <div id="alerts-modal-body">
         <p class="modal-eyebrow">STAY IN THE LOOP</p>
         <h2 class="modal-title" id="alerts-modal-heading">Get Cruise Alerts</h2>
-        <p style="color:var(--mist);font-size:.95rem;margin:.5rem 0 1.5rem">We'll notify you when new multi-segment routes, repositioning deals, and back-to-back opportunities are added.</p>
+        <p style="color:var(--mist-aa);font-size:.95rem;margin:.5rem 0 1.5rem">We'll notify you when new multi-segment routes, repositioning deals, and back-to-back opportunities are added.</p>
         <div class="modal-field">
           <label class="modal-label" for="alerts-name">YOUR NAME</label>
           <input class="modal-input" id="alerts-name" type="text" placeholder="Your name" autocomplete="name">
@@ -4209,7 +4243,7 @@
           <button id="alerts-submit-btn" class="btn-primary" style="flex:1;font-size:1rem;padding:.8rem 1.5rem" onclick="submitAlerts()">Notify Me</button>
           <button class="btn-outline" style="padding:.8rem 1.5rem;font-size:1rem" onclick="closeAlertsModal()">Cancel</button>
         </div>
-        <p style="text-align:center;font-size:.78rem;color:var(--mist);margin-top:1rem">No spam. Unsubscribe anytime.</p>
+        <p style="text-align:center;font-size:.78rem;color:var(--mist-aa);margin-top:1rem">No spam. Unsubscribe anytime.</p>
       </div>
     </div>
   </div>

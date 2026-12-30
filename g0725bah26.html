@@ -150,7 +150,7 @@
     font-size: 0.65rem;
     letter-spacing: 0.3em;
     text-transform: uppercase;
-    color: var(--gold);
+    color: #e0c06a;
     margin-bottom: 1rem;
     position: relative;
     z-index: 2;
@@ -171,7 +171,7 @@
     font-family: 'Cormorant Garamond', serif;
     font-size: 1.4rem;
     font-style: italic;
-    color: var(--gold);
+    color: #e0c06a;
     margin: 0.6rem 0 1.5rem;
     position: relative;
     z-index: 2;
@@ -195,7 +195,7 @@
     margin-bottom: 2rem;
   }
 
-  .hero-details strong { color: var(--gold); }
+  .hero-details strong { color: #e0c06a; }
 
   .hero-badges {
     display: flex;
@@ -262,7 +262,7 @@
     font-size: 0.55rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: rgba(255,255,255,0.4);
+    color: rgba(255,255,255,0.8);
     margin-bottom: 0.2rem;
   }
 
@@ -270,13 +270,13 @@
     font-family: 'Cormorant Garamond', serif;
     font-size: 0.9rem;
     font-weight: 600;
-    color: var(--gold);
+    color: #e0c06a;
     margin-bottom: 0.15rem;
   }
 
   .port-sub {
     font-size: 0.58rem;
-    color: rgba(255,255,255,0.55);
+    color: rgba(255,255,255,0.8);
   }
 
   /* ── SECTIONS ── */
@@ -291,7 +291,7 @@
     font-size: 0.62rem;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: var(--rust);
+    color: #a84a1a;
     margin-bottom: 0.5rem;
   }
 
@@ -327,7 +327,7 @@
   .amenity-text h3 {
     font-family: 'Cormorant Garamond', serif;
     font-size: 1.6rem;
-    color: var(--gold);
+    color: #e0c06a;
     margin-bottom: 0.3rem;
   }
 
@@ -338,7 +338,7 @@
     border: 1px solid rgba(192,90,42,0.2);
     padding: 0.7rem 1rem;
     font-size: 0.75rem;
-    color: var(--rust);
+    color: #a84a1a;
   }
 
   /* ── DEADLINES ── */
@@ -401,7 +401,7 @@
   }
 
   .checklist li:hover { border-left-color: var(--gold); }
-  .checklist li::before { content: '✓'; color: var(--gold); font-weight: 700; flex-shrink: 0; }
+  .checklist li::before { content: '✓'; color: #7a5c14; font-weight: 700; flex-shrink: 0; }
 
   /* ── PRICING NOTE ── */
   .pricing-note {
@@ -475,7 +475,7 @@
 
   .reserve-note {
     font-size: 0.68rem;
-    color: rgba(255,255,255,0.35);
+    color: rgba(255,255,255,0.65);
     margin-top: 1rem;
     position: relative;
     z-index: 2;
@@ -588,7 +588,7 @@
 
   .faq-a {
     font-size: 0.82rem;
-    color: var(--muted);
+    color: #6e6254;
     line-height: 1.7;
     padding-right: 2rem;
     padding-bottom: 1rem;
@@ -660,7 +660,7 @@
 
   .footer-copy {
     font-size: 0.62rem;
-    color: rgba(255,255,255,0.25);
+    color: rgba(255,255,255,0.65);
   }
 
   /* ── RESPONSIVE ── */
@@ -737,10 +737,10 @@
   padding:2rem;
 ">
   <div style="font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:700;color:white;line-height:1;margin-bottom:0.4rem;">PATRIOTS</div>
-  <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-style:italic;color:#b8912a;margin-bottom:2rem;">Group Cruise 2026</div>
+  <div style="font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-style:italic;color:#e0c06a;margin-bottom:2rem;">Group Cruise 2026</div>
   <div style="width:50px;height:1px;background:rgba(184,145,42,0.5);margin:0 auto 2rem;"></div>
-  <div style="font-family:'DM Sans',sans-serif;font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:1rem;">Enter Passcode to Continue</div>
-  <input id="passcode-input" type="password" aria-label="Passcode" placeholder="••••••••••"
+  <label for="passcode-input" style="font-family:'DM Sans',sans-serif;font-size:0.65rem;letter-spacing:0.25em;text-transform:uppercase;color:rgba(255,255,255,0.85);margin-bottom:1rem;display:block;">Enter Passcode to Continue</label>
+  <input id="passcode-input" type="password" placeholder="••••••••••"
     style="
       font-family:'DM Sans',sans-serif;
       font-size:1.1rem;
@@ -774,15 +774,14 @@
   onmouseover="this.style.background='white'"
   onmouseout="this.style.background='#b8912a'"
   >Enter →</button>
-  <div id="passcode-error" style="
-    color:#c05a2a;
+  <div id="passcode-error" aria-live="assertive" aria-atomic="true" style="
+    color:rgba(255,255,255,0.9);
     font-size:0.72rem;
     margin-top:0.8rem;
     font-family:'DM Sans',sans-serif;
-    opacity:0;
-    transition:opacity 0.3s;
-  ">Incorrect passcode. Please try again.</div>
-  <div style="font-size:0.6rem;color:rgba(255,255,255,0.2);margin-top:3rem;font-family:'DM Sans',sans-serif;">
+    min-height:1.2em;
+  "></div>
+  <div aria-hidden="true" style="font-size:0.6rem;color:rgba(255,255,255,0.2);margin-top:3rem;font-family:'DM Sans',sans-serif;">
     AtypicalTwist Travel · Hosted by Cornerstone Travel
   </div>
 </div>
@@ -798,11 +797,11 @@ function checkPasscode() {
       document.getElementById('passcode-overlay').style.display = 'none';
     }, 500);
   } else {
-    error.style.opacity = '1';
+    error.textContent = 'Incorrect passcode. Please try again.';
     document.getElementById('passcode-input').value = '';
-    document.getElementById('passcode-input').style.borderColor = '#c05a2a';
+    document.getElementById('passcode-input').style.borderColor = 'rgba(255,100,100,0.6)';
     setTimeout(() => {
-      error.style.opacity = '0';
+      error.textContent = '';
       document.getElementById('passcode-input').style.borderColor = 'rgba(255,255,255,0.2)';
     }, 2500);
   }
